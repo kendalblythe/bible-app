@@ -22,8 +22,7 @@
     "typescript": "6.0.3"
   },
   "resolutions": {
-    "minimatch": "11.0.9",
-    "postcss": "8.5.31"
+    "minimatch": "11.0.10"
   },
   "lint-staged": {
     "apps/**/*.{js,ts,jsx,tsx}": [
