@@ -13,7 +13,7 @@
   "dependencies": {
     "@tanstack/react-query": "5.104.5",
     "@tanstack/react-query-devtools": "5.104.5",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "clsx": "2.1.1",
     "daisyui": "5.7.50",
     "next": "16.4.5",
